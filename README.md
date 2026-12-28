@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/jorge-echeverria2710"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:jfloresjef365@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Based_in-New_York-111827?style=flat" alt="New York"/>
+  <img src="https://img.shields.io/badge/Based_in-San_Salvador-111827?style=flat" alt="San Salvador"/>
   <img src="https://img.shields.io/badge/Languages-English_%7C_Spanish_%7C_German_(A2)-111827?style=flat" alt="English | Spanish | German (A2)"/>
 </p>
 
@@ -22,6 +22,7 @@ I'm a full stack developer and digital business student, so I care as much about
 - 🍎 **iOS:** native apps with Swift and SwiftUI, plus cross-platform mobile with Flutter
 - 📈 **Interested in:** quantitative trading and market data analysis
 - 🌍 **Languages:** English, Spanish and German (A2, working toward B1)
+- 🏠 **Location:** San Salvador, El Salvador. Also open to remote work
 
 ---
 
