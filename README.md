@@ -66,6 +66,12 @@ Payments, write-offs, adjustments with review, and **field collections**: number
 - ~280 automated end-to-end checks across receivables, collections and payment promises
 - Production setup with Docker, Caddy, and backup/restore scripts
 
+#### 🚀 [How far is up?](https://github.com/Jechev1/Space_Syntax) · JavaScript · React · Vite
+Browser game about planning a crewed trip to the Moon with real NASA data, built by a team of four for **NASA Space Apps 2026** ([play it](https://spacesyntax.laubuilds.work)).
+- I worked on the game engine (communications and landing phases) and the React screens for landing, surface exploration and the flight home
+- Set up the CI that tests every pull request and checks the live site after each deploy
+- Cut the game images from 45 MB to 14 MB
+
 #### ☁️ [CloudShop on AWS](https://github.com/Jechev1/nube1) · Terraform · Lambda · EventBridge
 Serverless e-commerce backend provisioned **100% with Terraform**: S3 + CloudFront + WAF, API Gateway with Cognito JWT auth, DynamoDB, and an `OrderCreated` event fanned out through EventBridge to inventory, audit and email Lambdas.
 Observability with a CloudWatch dashboard, 14 alarms and DLQs. I found and fixed a real IAM/SES permissions bug through those alarms.
