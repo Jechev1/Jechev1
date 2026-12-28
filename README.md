@@ -66,8 +66,13 @@ Payments, write-offs, adjustments with review, and **field collections**: number
 - ~280 automated end-to-end checks across receivables, collections and payment promises
 - Production setup with Docker, Caddy, and backup/restore scripts
 
-#### 📈 NUVANTIQ · TypeScript · Go · Python
+#### 📈 NUVANTIQ · Next.js · Go · Python · React Native
 Fintech project I'm building, focused on financial education and strategy backtesting. In development, private repository.
+- **Web:** Next.js, React, TypeScript, Tailwind CSS
+- **Mobile:** React Native, Expo, SQLite
+- **Backend:** Go
+- **Backtesting:** Python, pandas and NumPy, running in the browser with Pyodide
+- **CI:** GitHub Actions
 
 #### 🚀 [How far is up?](https://github.com/Jechev1/Space_Syntax) · JavaScript · React · Vite
 Browser game about planning a crewed trip to the Moon with real NASA data, built by a team of four for **NASA Space Apps 2026** ([play it](https://spacesyntax.laubuilds.work)).
